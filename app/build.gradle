@@ -1,2 +1,2 @@
 plugins { id 'com.android.application' version '8.7.3' }
-android { namespace 'com.slingshot.reader'; compileSdk 35; defaultConfig { applicationId 'com.slingshot.reader'; minSdk 23; targetSdk 32; versionCode 28; versionName '2.8' } }
+android { namespace 'com.slingshot.reader'; compileSdk 35; defaultConfig { applicationId 'com.slingshot.reader'; minSdk 23; targetSdk 32; versionCode 29; versionName '2.9' } }
